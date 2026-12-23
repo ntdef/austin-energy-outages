@@ -1,32 +1,84 @@
 [
   {
-    "lat": 30.30048,
-    "lon": -97.79897,
-    "source": "https://kubra.io/cluster-data/130/20d293c6-08fd-41b3-b96b-d2f522c74990/af7a9a51-baf0-40d9-a23a-181cf77898e4/public/cluster-1/02313012031.json",
-    "cause": "Austin Energy: Maintenance scheduled today in your area may require an interruption in electric service. We apologize for any inconvenience this may cause.",
-    "cause_orig": "Planned",
+    "lat": null,
+    "lon": [
+      [
+        -97.78715,
+        30.18437
+      ],
+      [
+        -97.78752,
+        30.18507
+      ],
+      [
+        -97.78644,
+        30.18816
+      ],
+      [
+        -97.78638,
+        30.18831
+      ],
+      [
+        -97.78618,
+        30.18858
+      ],
+      [
+        -97.78607,
+        30.18871
+      ],
+      [
+        -97.78573,
+        30.18855
+      ],
+      [
+        -97.78613,
+        30.18593
+      ],
+      [
+        -97.78715,
+        30.18437
+      ]
+    ],
+    "source": "https://kubra.io/cluster-data/021/20d293c6-08fd-41b3-b96b-d2f522c74990/e6faa434-5ec6-4804-8e65-4c6d279231f0/public/cluster-1/023130120.json",
+    "cause": "Electrical equipment failure",
+    "cause_orig": "Equipment",
     "cluster": false,
     "crew_status": "One or more crews have been assigned. ",
     "crew_status_orig": "Onsite",
-    "start_time": "2026-12-22T15:33Z",
-    "etr": "ETR-EXP",
+    "start_time": "2026-12-22T19:55:52Z",
+    "etr": "2026-12-23T07:00:31Z",
     "n_out": 1,
-    "type_id": "11-0",
-    "_id": "30.30048-97.79897"
+    "type_id": "9-0",
+    "_id": "null[[-97.78715,30.18437],[-97.78752,30.18507],[-97.78644,30.18816],[-97.78638,30.18831],[-97.78618,30.18858],[-97.78607,30.18871],[-97.78573,30.18855],[-97.78613,30.18593],[-97.78715,30.18437]]"
   },
   {
-    "lat": 30.18731,
-    "lon": -97.78629,
-    "source": "https://kubra.io/cluster-data/303/20d293c6-08fd-41b3-b96b-d2f522c74990/af7a9a51-baf0-40d9-a23a-181cf77898e4/public/cluster-1/02313012033303.json",
-    "cause": null,
-    "cause_orig": null,
-    "cluster": true,
-    "crew_status": null,
-    "crew_status_orig": null,
-    "start_time": "2026-12-22T19:55:52Z",
-    "etr": "2026-12-22T22:59:31Z",
-    "n_out": 2,
-    "type_id": "14-0",
-    "_id": "30.18731-97.78629"
+    "lat": 30.39759,
+    "lon": -97.70517,
+    "source": "https://kubra.io/cluster-data/121/20d293c6-08fd-41b3-b96b-d2f522c74990/e6faa434-5ec6-4804-8e65-4c6d279231f0/public/cluster-1/023130121.json",
+    "cause": "Under Investigation",
+    "cause_orig": "No Selection",
+    "cluster": false,
+    "crew_status": "One or more crews have been assigned. ",
+    "crew_status_orig": "En Route",
+    "start_time": "2026-12-23T00:48Z",
+    "etr": "2026-12-23T03:04:09Z",
+    "n_out": 1,
+    "type_id": "9-0",
+    "_id": "30.39759-97.70517"
+  },
+  {
+    "lat": 30.31586,
+    "lon": -97.72409,
+    "source": "https://kubra.io/cluster-data/121/20d293c6-08fd-41b3-b96b-d2f522c74990/e6faa434-5ec6-4804-8e65-4c6d279231f0/public/cluster-1/023130121.json",
+    "cause": "Electrical equipment failure",
+    "cause_orig": "Equipment",
+    "cluster": false,
+    "crew_status": "One or more crews have been assigned. ",
+    "crew_status_orig": "Onsite",
+    "start_time": "2026-12-23T00:25:34Z",
+    "etr": "2026-12-23T02:49:00Z",
+    "n_out": 1,
+    "type_id": "9-1",
+    "_id": "30.31586-97.72409"
   }
 ]

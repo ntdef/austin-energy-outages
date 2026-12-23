@@ -3,18 +3,54 @@
     {
       "geometry": {
         "coordinates": [
-          -97.79897,
-          30.30048
+          [
+            [
+              -97.78715,
+              30.18437
+            ],
+            [
+              -97.78752,
+              30.18507
+            ],
+            [
+              -97.78644,
+              30.18816
+            ],
+            [
+              -97.78638,
+              30.18831
+            ],
+            [
+              -97.78618,
+              30.18858
+            ],
+            [
+              -97.78607,
+              30.18871
+            ],
+            [
+              -97.78573,
+              30.18855
+            ],
+            [
+              -97.78613,
+              30.18593
+            ],
+            [
+              -97.78715,
+              30.18437
+            ]
+          ]
         ],
-        "type": "Point"
+        "type": "Polygon"
       },
       "properties": {
         "desc": {
           "cause": {
-            "EN-US": "Austin Energy: Maintenance scheduled today in your area may require an interruption in electric service. We apologize for any inconvenience this may cause.",
-            "ES-ES": "Austin Energy: Se realizara mantenimiento hoy en su area y quizas sea necesario interrumpir el servicio electrico. Nos disculpamos por cualquier inconveniente que esto pueda causar.",
-            "es-US": "Austin Energy: Se realizara mantenimiento hoy en su area y quizas sea necesario interrumpir el servicio electrico. Nos disculpamos por cualquier inconveniente que esto pueda causar.",
-            "orig": "Planned"
+            "EN-US": "Electrical equipment failure",
+            "ES-ES": "Falla del equipo el\u00e9ctrico",
+            "es-US": "Falla del equipo el\u00e9ctrico",
+            "orig": "Equipment"
           },
           "cluster": false,
           "comments": null,
@@ -26,16 +62,16 @@
             "orig": "Onsite"
           },
           "cust_a": {
-            "val": 1
+            "val": 40
           },
-          "etr": "ETR-EXP",
+          "etr": "2026-12-23T07:00:31Z",
           "etr_confidence": null,
           "inc_id": null,
           "n_out": 1,
-          "start_time": "2026-12-22T15:33Z"
+          "start_time": "2026-12-22T19:55:52Z"
         },
-        "id": "11-0",
-        "source": "https://kubra.io/cluster-data/130/20d293c6-08fd-41b3-b96b-d2f522c74990/af7a9a51-baf0-40d9-a23a-181cf77898e4/public/cluster-1/02313012031.json",
+        "id": "9-0",
+        "source": "https://kubra.io/cluster-data/021/20d293c6-08fd-41b3-b96b-d2f522c74990/e6faa434-5ec6-4804-8e65-4c6d279231f0/public/cluster-1/023130120.json",
         "title": "Area Outage"
       },
       "type": "Feature"
@@ -43,29 +79,79 @@
     {
       "geometry": {
         "coordinates": [
-          -97.78629,
-          30.18731
+          -97.70517,
+          30.39759
         ],
         "type": "Point"
       },
       "properties": {
         "desc": {
-          "cause": null,
-          "cluster": true,
-          "comments": null,
-          "crew_icon": false,
-          "crew_status": null,
-          "cust_a": {
-            "val": 128
+          "cause": {
+            "EN-US": "Under Investigation",
+            "ES-ES": "Investigaci\u00f3n en curso",
+            "es-US": "Investigaci\u00f3n en curso",
+            "orig": "No Selection"
           },
-          "etr": "2026-12-22T22:59:31Z",
+          "cluster": false,
+          "comments": null,
+          "crew_icon": true,
+          "crew_status": {
+            "EN-US": "One or more crews have been assigned. ",
+            "ES-ES": "Uno o m\u00e1s equipos se ha asignado. ",
+            "es-US": "Una o m\u00e1s tripulaciones est\u00e1n en camino.  ",
+            "orig": "En Route"
+          },
+          "cust_a": {
+            "val": 1
+          },
+          "etr": "2026-12-23T03:04:09Z",
           "etr_confidence": null,
           "inc_id": null,
-          "n_out": 2,
-          "start_time": "2026-12-22T19:55:52Z"
+          "n_out": 1,
+          "start_time": "2026-12-23T00:48Z"
         },
-        "id": "14-0",
-        "source": "https://kubra.io/cluster-data/303/20d293c6-08fd-41b3-b96b-d2f522c74990/af7a9a51-baf0-40d9-a23a-181cf77898e4/public/cluster-1/02313012033303.json",
+        "id": "9-0",
+        "source": "https://kubra.io/cluster-data/121/20d293c6-08fd-41b3-b96b-d2f522c74990/e6faa434-5ec6-4804-8e65-4c6d279231f0/public/cluster-1/023130121.json",
+        "title": "Area Outage"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -97.72409,
+          30.31586
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "desc": {
+          "cause": {
+            "EN-US": "Electrical equipment failure",
+            "ES-ES": "Falla del equipo el\u00e9ctrico",
+            "es-US": "Falla del equipo el\u00e9ctrico",
+            "orig": "Equipment"
+          },
+          "cluster": false,
+          "comments": null,
+          "crew_icon": true,
+          "crew_status": {
+            "EN-US": "One or more crews have been assigned. ",
+            "ES-ES": "Uno o m\u00e1s equipos se ha asignado. ",
+            "es-US": "Uno o m\u00e1s equipos est\u00e1n trabajando en reparaciones. ",
+            "orig": "Onsite"
+          },
+          "cust_a": {
+            "val": 25
+          },
+          "etr": "2026-12-23T02:49:00Z",
+          "etr_confidence": null,
+          "inc_id": null,
+          "n_out": 1,
+          "start_time": "2026-12-23T00:25:34Z"
+        },
+        "id": "9-1",
+        "source": "https://kubra.io/cluster-data/121/20d293c6-08fd-41b3-b96b-d2f522c74990/e6faa434-5ec6-4804-8e65-4c6d279231f0/public/cluster-1/023130121.json",
         "title": "Area Outage"
       },
       "type": "Feature"
