@@ -1,4 +1,138 @@
 {
-  "features": [],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -97.88185,
+              30.23446
+            ],
+            [
+              -97.88682,
+              30.23573
+            ],
+            [
+              -97.88702,
+              30.23598
+            ],
+            [
+              -97.88187,
+              30.23498
+            ],
+            [
+              -97.8817,
+              30.23473
+            ],
+            [
+              -97.88185,
+              30.23446
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "desc": {
+          "cause": {
+            "EN-US": "Under Investigation",
+            "ES-ES": "Investigaci\u00f3n en curso",
+            "es-US": "Investigaci\u00f3n en curso",
+            "orig": "No Selection"
+          },
+          "cluster": false,
+          "comments": null,
+          "crew_icon": false,
+          "crew_status": {
+            "EN-US": "Pending",
+            "ES-ES": "Pendiente",
+            "es-US": "Pendiente",
+            "orig": "N/A"
+          },
+          "cust_a": {
+            "val": 23
+          },
+          "etr": "2026-12-31T22:47:11Z",
+          "etr_confidence": null,
+          "inc_id": null,
+          "n_out": 1,
+          "start_time": "2026-12-31T19:42:32Z"
+        },
+        "id": "7-0",
+        "source": "https://kubra.io/cluster-data/103/20d293c6-08fd-41b3-b96b-d2f522c74990/f1f5dae6-1d4d-42d7-9487-c79143a6bfa8/public/cluster-1/0231301.json",
+        "title": "Area Outage"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -97.62143,
+              30.41837
+            ],
+            [
+              -97.62205,
+              30.41865
+            ],
+            [
+              -97.62288,
+              30.41944
+            ],
+            [
+              -97.62341,
+              30.42003
+            ],
+            [
+              -97.62275,
+              30.41997
+            ],
+            [
+              -97.62167,
+              30.41953
+            ],
+            [
+              -97.621,
+              30.41913
+            ],
+            [
+              -97.62143,
+              30.41837
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "desc": {
+          "cause": {
+            "orig": "Weather"
+          },
+          "cluster": false,
+          "comments": null,
+          "crew_icon": true,
+          "crew_status": {
+            "EN-US": "One or more crews have been assigned. ",
+            "ES-ES": "Uno o m\u00e1s equipos se ha asignado. ",
+            "es-US": "Uno o m\u00e1s equipos est\u00e1n trabajando en reparaciones. ",
+            "orig": "Onsite"
+          },
+          "cust_a": {
+            "val": 12
+          },
+          "etr": "ETR-EXP",
+          "etr_confidence": null,
+          "inc_id": null,
+          "n_out": 1,
+          "start_time": "2026-12-31T15:44:55Z"
+        },
+        "id": "7-1",
+        "source": "https://kubra.io/cluster-data/103/20d293c6-08fd-41b3-b96b-d2f522c74990/f1f5dae6-1d4d-42d7-9487-c79143a6bfa8/public/cluster-1/0231301.json",
+        "title": "Area Outage"
+      },
+      "type": "Feature"
+    }
+  ],
   "type": "FeatureCollection"
 }
